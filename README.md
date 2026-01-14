@@ -1,3 +1,90 @@
+# 🚀 REST API — NestJS & MongoDB
+
+A modern, production-ready **REST API** built using **NestJS**, **TypeScript**, and **MongoDB**.  
+This project demonstrates clean backend architecture
+, data validation, and comprehensive testing suitable for real-world applications.
+
+---
+
+## 📌 Project Summary
+
+This project is a full-featured **RESTful API** developed with **NestJS**, following industry best practices for scalability, security, and maintainability.
+
+It includes data persistence with MongoDB, structured validation using DTOs and Pipes, and both unit and end-to-end testing. The API is documented using **Swagger**, providing a clean and interactive interface for exploring endpoints.
+
+---
+
+## 🖼️ API Documentation (Swagger UI)
+
+> Screenshots of the automatically generated Swagger documentation used to explore and test the API.
+
+<img width="1506" height="914" alt="Screenshot 2026-01-14 152611" src="https://github.com/user-attachments/assets/9643952d-9560-4bd8-83c5-e13156cd26c9" />
+<img width="960" height="891" alt="Screenshot 2026-01-14 152653" src="https://github.com/user-attachments/assets/0363edae-c5ee-4a8c-95f4-2ba866d78e5b" />
+<img width="957" height="780" alt="Screenshot 2026-01-14 152754" src="https://github.com/user-attachments/assets/54193704-b938-48a7-8875-e58f4d8f4d5d" />
+<img width="969" height="525" alt="Screenshot 2026-01-14 152808" src="https://github.com/user-attachments/assets/1fa96edf-c877-4c63-954f-d4c5252a28b5" />
+<img width="960" height="630" alt="Screenshot 2026-01-14 152828" src="https://github.com/user-attachments/assets/cb6d0f90-a280-4530-a85b-5415ac60cc1d" />
+
+---
+
+## 🚀 Key Features
+
+* REST API built with **NestJS**
+* Modular and scalable architecture
+* MongoDB integration using **Mongoose**
+* DTO-based request validation
+* Centralized error handling with Pipes
+* Fully documented API using **Swagger**
+* Unit and end-to-end testing
+
+---
+
+## 🛠️ Technologies Used
+
+* **NestJS**
+* **TypeScript**
+* **Node.js**
+* **MongoDB**
+* **Mongoose**
+* **Class Validator & Pipes**
+* **Swagger**
+* **Jest (Unit & e2e Testing)**
+
+---
+
+## 🧠 Skills Demonstrated
+
+* Building scalable backend systems with NestJS
+* Clean architecture & separation of concerns
+* Writing custom guards and middleware
+* Data validation and error handling
+* MongoDB schema design
+* API documentation with Swagger
+* Unit and end-to-end testing strategies
+
+---
+
+## 🎯 Why This Project Matters
+
+This project demonstrates the ability to:
+
+* Build **production-grade REST APIs**
+* Apply backend best practices using NestJS
+* Secure APIs with modern authentication patterns
+* Write reliable, testable, and maintainable code
+* Deliver well-documented APIs ready for frontend or mobile consumption
+---
+
+## 📈 Project Outcome
+
+* Fully functional REST API
+* Secure authentication & protected routes
+* Clean, modular codebase
+* Comprehensive API documentation
+* High test coverage with unit & e2e tests
+* Production-ready architecture
+
+---
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
